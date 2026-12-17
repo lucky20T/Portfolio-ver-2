@@ -1,4 +1,3 @@
-import React from 'react';
 import { TypeAnimation } from 'react-type-animation';
 import abstractImg from '../Asset/Art/Mysterious Abstract Terrain - Sci-Fi Moody Landscape Art.jpeg';
 import resumePdf from '../Asset/Resume.pdf';
@@ -14,11 +13,11 @@ const Hero = ({ onOpenContact }) => {
           <h4 className="hero-subtitle" data-aos="fade-up">
             <TypeAnimation
               sequence={[
-                'Aspiring Game Developer • Unreal Engine • C++',
+                'Game Developer • Unreal Engine • C++',
                 2000,
-                'Aspiring Game Developer • 3D Artist • Blender',
+                '3D Environment Artist • Blender',
                 2000,
-                'Aspiring Game Developer • Logic Designer',
+                'React Developer • Gameplay Systems',
                 2000
               ]}
               wrapper="span"
@@ -31,8 +30,8 @@ const Hero = ({ onOpenContact }) => {
             <span className="gradient-text">One Frame</span> At A Time
           </h1>
           <p className="hero-description" data-aos="fade-up" data-aos-delay="200">
-            B.Tech Computer Science student building gameplay systems, 
-            immersive prototypes, and real-world projects — one commit at a time.
+            Computer Science student focused on game development with Unreal Engine and C++,
+            backed by original Game Design Documents, 3D work in Blender, and interactive React applications.
           </p>
           <div className="hero-btns" style={{flexWrap: 'wrap'}} data-aos="fade-up" data-aos-delay="300">
             <a href="#projects" className="btn btn-primary">View Projects</a>

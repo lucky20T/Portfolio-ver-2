@@ -1,4 +1,3 @@
-import React from 'react';
 import certUnreal from '../Asset/Certifications/CertificateOfCompletion_Unreal Engine 5.6 Essential Training.png';
 import certCpp from '../Asset/Certifications/C--_Essentials_1_certificate.png';
 import certHackMadras from '../Asset/Certifications/Game_Trade_Hackathon_IIT_Madras.png';
@@ -7,20 +6,20 @@ import certEpicGameDesign from '../Asset/Certifications/Epic_Games_Game_Design_I
 
 const skills = [
   { 
-    name: "Programming", 
-    items: ["C++", "Python (Basic)", "React"] 
+    name: "Languages & Web", 
+    items: ["C++", "Python (Basic)", "JavaScript", "React", "UI Development"] 
   },
   { 
     name: "Game Development", 
-    items: ["Unreal Engine (Blueprints, Gameplay)", "Godot (Basics)"] 
+    items: ["Unreal Engine", "Blueprints", "Gameplay Systems", "Game Logic Design", "Godot (Basics)"] 
   },
   { 
     name: "3D & Creative Tools", 
-    items: ["Blender (2D & 3D Modeling)", "FL Studio (Basics)", "Sketching"] 
+    items: ["Blender", "FL Studio", "Sketching"] 
   },
   {
-    name: "Other Skills",
-    items: ["Problem Solving", "Game Logic Design", "Basic UI Development", "Content Creation"]
+    name: "Version Control",
+    items: ["Git", "GitHub"]
   }
 ];
 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 const Navbar = ({ onOpenContact }) => {
   const [scrolled, setScrolled] = useState(false);
@@ -35,7 +35,9 @@ const Navbar = ({ onOpenContact }) => {
         <ul className="nav-links">
           <li><a href="#hero">Home</a></li>
           <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><button onClick={onOpenContact} style={{background: 'none', border: 'none', cursor: 'pointer', fontSize: '0.9rem', fontWeight: 500, color: 'var(--text-secondary)'}}>Contact</button></li>
         </ul>
         <div className="nav-actions">

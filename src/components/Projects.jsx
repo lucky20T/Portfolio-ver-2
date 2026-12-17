@@ -1,9 +1,6 @@
-import React from 'react';
 import streakForgeImg from '../Asset/Project/streak-forge.png';
 import platformerImg from '../Asset/Project/Platformaning_knight_Game_Play.png';
 import mathPuzzleImg from '../Asset/Project/kid-math-puzzle_Game_Play.png';
-import abstractImg from '../Asset/Art/Mysterious Abstract Terrain - Sci-Fi Moody Landscape Art.jpeg';
-import propic from '../Asset/propic/MainPropic.png';
 import portfolioV1Img from '../Asset/Project/Portfolio-ver-1Protfolio.png';
 
 // Art Assets
@@ -14,40 +11,49 @@ import art3 from '../Asset/Art/Serene Green & White Abstract Sphere Art - Organi
 import audio1 from '../Asset/Music/lofi_G_3.mp3';
 import audio2 from '../Asset/Music/try_H_4.mp3';
 
+const gddLink = "https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy8yMThCNzdEMzQ4QTAxMDMzL0lnQVVvdDU4ZEhnY1FwaWpTeF9lX2JhMEFXazRSd1pZRnZjQnU1RE90WUdVZmxZP2U9VDlPTmFs&id=218B77D348A01033%21s7cdea2147874421c98a34b1fdefdb6b4&cid=218B77D348A01033";
+
 const programmingProjects = {
   web: [
     {
-      title: "Streak Forge",
-      description: "Built a productivity and habit-tracking web application focused on clean UI and interactive tracking systems.",
+      title: "Streak Forge (React)",
+      description: "Built a habit-tracking app that helps users maintain daily streaks and monitor their progress using reusable React components and a responsive dashboard interface.",
       link: "https://streak-forge-omega.vercel.app/",
       github: "https://github.com/lucky20T/streak-forge",
       image: streakForgeImg,
-      tags: ["React", "Component-Based", "Responsive"]
+      tags: ["React", "Reusable Components", "Dashboard UI"]
     },
     {
-      title: "Portfolio Website (Old Version)",
-      description: "Built a personal portfolio website showcasing projects, skills, and my development journey.",
+      title: "Portfolio Website",
+      description: "Designed and built a personal portfolio showcasing game development projects, GDDs, and technical skills with responsive layouts and a project presentation system.",
       link: "https://lucky20t.github.io/Portfolio-ver-1/Protfolio3.html",
       image: portfolioV1Img,
-      tags: ["HTML/CSS", "JavaScript", "Vibe Coding"]
+      tags: ["HTML/CSS", "JavaScript", "Responsive Design"]
     }
   ],
   game: [
     {
       title: "Platforming Knight",
-      description: "My first game project built in Godot. Features 2D platforming mechanics, combat systems, and custom level design.",
+      description: "First game project built in Godot featuring 2D platforming mechanics, combat systems, and custom level design.",
       link: "https://lucky20t.github.io/first_try_GoDot/GoDot/index.html",
       github: "https://github.com/lucky20T/first_try_GoDot",
       image: platformerImg,
       tags: ["Godot", "GDScript", "2D Platformer"]
     },
     {
-      title: "Math Puzzle Game",
-      description: "Built a React-based math puzzle game using vibe coding workflows. Designed responsive UI and interactive puzzle mechanics.",
+      title: "Math Puzzle Game (React)",
+      description: "Built a browser-based educational puzzle game in React that generates interactive math challenges with score tracking and a responsive UI across screen sizes.",
       link: "https://kid-math-puzzle.vercel.app/",
       github: "https://github.com/lucky20T/kid-math-puzzle",
       image: mathPuzzleImg,
-      tags: ["React", "UI/UX", "Vibe Coding"]
+      tags: ["React", "Score Tracking", "Responsive UI"]
+    },
+    {
+      title: "Game Design Documents (GDD Collection)",
+      description: "Wrote original game concepts covering gameplay loops, progression systems, mechanics, and development plans, structured like industry-style GDDs.",
+      link: gddLink,
+      linkLabel: "View Collection",
+      tags: ["Game Design", "Gameplay Loops", "Progression Systems", "GDD"]
     }
   ]
 };
@@ -55,21 +61,21 @@ const programmingProjects = {
 const artProjects = [
   {
     title: "Cyberpunk Cube",
-    description: "Abstract glitch aesthetic digital art print exploring geometric forms.",
+    description: "Abstract glitch aesthetic digital art print exploring geometric forms and visual styling.",
     image: art1,
     tags: ["Digital Art", "Abstract"]
   },
   {
-    title: "Mysterious Terrain",
-    description: "Sci-Fi moody landscape art focusing on atmosphere and lighting.",
+    title: "3D Environment Experiments (Blender)",
+    description: "Modeled 3D assets and sci-fi environments in Blender, practicing lighting, scene composition, and environment design workflows.",
     image: art2,
-    tags: ["3D Environment", "Sci-Fi"]
+    tags: ["Blender", "3D Environments", "Lighting"]
   },
   {
     title: "Organic Sphere",
-    description: "Serene abstract organic digital design focusing on flow and balance.",
+    description: "Serene abstract organic digital design focusing on form, lighting, and visual balance.",
     image: art3,
-    tags: ["Organic", "Abstract"]
+    tags: ["Blender", "Abstract"]
   }
 ];
 
@@ -87,8 +93,6 @@ const soundProjects = [
     audio: audio2
   }
 ];
-
-const gddLink = "https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvYy8yMThCNzdEMzQ4QTAxMDMzL0lnQVVvdDU4ZEhnY1FwaWpTeF9lX2JhMEFXazRSd1pZRnZjQnU1RE90WUdVZmxZP2U9VDlPTmFs&id=218B77D348A01033%21s7cdea2147874421c98a34b1fdefdb6b4&cid=218B77D348A01033";
 
 const Projects = () => {
   return (
@@ -203,7 +207,7 @@ const ProjectCard = ({ project }) => (
       <div className="project-actions">
         {project.link && project.link !== "#" && (
           <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
-            Live Demo 
+            {project.linkLabel || 'Live Demo'} 
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
         )}

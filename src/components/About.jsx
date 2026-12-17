@@ -1,4 +1,3 @@
-import React from 'react';
 import propic from '../Asset/propic/MainPropic.png';
 
 const About = () => {
@@ -15,41 +14,41 @@ const About = () => {
           <div className="about-content" data-aos="fade-left">
             <h2 className="section-title">My <span className="gradient-text">Journey</span></h2>
             <p className="about-text">
-              <strong>Objective:</strong> I am an aspiring Game Developer focused on <strong>Unreal Engine, C++</strong>, and interactive gameplay systems. Passionate about building game projects, improving technical skills, and combining creativity with problem-solving through hands-on development.
+              <strong>Summary:</strong> Computer Science student focused on game development with <strong>Unreal Engine and C++</strong>, backed by original Game Design Documents and 3D work in Blender. Also builds interactive React applications, seeking opportunities to apply technical and creative skills in game development.
             </p>
             <div className="education-section" style={{marginTop: '2rem', marginBottom: '1.5rem'}}>
               <h3 style={{color: 'var(--accent-primary)', marginBottom: '1rem', fontSize: '1.2rem', textTransform: 'uppercase', letterSpacing: '1px'}}>Education</h3>
               
               <div className="edu-item" style={{marginBottom: '1rem'}}>
-                <h4 style={{fontSize: '1.1rem', color: 'var(--text-primary)'}}>Bachelor of Technology (B.Tech), Computer Science</h4>
-                <p style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>SAGE University, Indore • 2024 – Present</p>
+                <h4 style={{fontSize: '1.1rem', color: 'var(--text-primary)'}}>Bachelor of Technology (B.Tech), Computer Science and Engineering</h4>
+                <p style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>SAGE University, Indore &bull; 2024 – Present &bull; CGPA: 7.3 / 10</p>
               </div>
 
               <div className="edu-item" style={{marginBottom: '1rem'}}>
                 <h4 style={{fontSize: '1.1rem', color: 'var(--text-primary)'}}>Class 12th (CBSE)</h4>
-                <p style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>Kendriya Vidyalaya • 2024</p>
+                <p style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>Kendriya Vidyalaya &bull; 2024</p>
               </div>
 
               <div className="edu-item">
                 <h4 style={{fontSize: '1.1rem', color: 'var(--text-primary)'}}>Class 10th (CBSE)</h4>
-                <p style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>Kendriya Vidyalaya • 2022</p>
+                <p style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>Kendriya Vidyalaya &bull; 2022</p>
               </div>
             </div>
             <p className="about-text">
-              <strong>Interests & Extracurriculars:</strong> Beyond coding, I am deeply involved in 3D Environment Design, Sketching, Concept Art, Chess, Learning Japanese, and exploring Indie Games and Creative Projects.
+              <strong>Interests &amp; Extracurriculars:</strong> Beyond coding, I am deeply involved in 3D Environment Design, Sketching, Concept Art, Chess, Learning Japanese, and exploring Indie Games and Creative Projects.
             </p>
             <div className="stats-grid">
               <div className="stat-card glass-card" data-aos="fade-up" data-aos-delay="100">
-                <h3>Intern</h3>
-                <p>Experience</p>
+                <h3>6 Mos</h3>
+                <p>Unreal Engine Intern</p>
               </div>
               <div className="stat-card glass-card" data-aos="fade-up" data-aos-delay="200">
                 <h3>5+</h3>
                 <p>Projects</p>
               </div>
               <div className="stat-card glass-card" data-aos="fade-up" data-aos-delay="300">
-                <h3>100%</h3>
-                <p>Game Dev Focus</p>
+                <h3>7.3</h3>
+                <p>B.Tech CGPA</p>
               </div>
             </div>
           </div>
